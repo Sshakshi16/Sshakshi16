@@ -9,7 +9,7 @@
 
 ## About me
 
-I am a Cloud Operations Engineer in **AWS Managed Services (AMS)**. I help operate customer AWS environments as part of a 24/7 follow-the-sun operations team, working with a secure, read-only-by-default access model where every access is justified and logged in AWS CloudTrail.
+I am a Cloud Operations Engineer in **AWS Managed Services (AMS)**. I help operate customer AWS environments as part of a 24/7 follow-the-sun operations team, implementing customer changes in their AWS accounts through the AMS change management process (RFCs and service requests), with access that is controlled and logged in AWS CloudTrail.
 
 I have 3+ years of experience designing, operating, and optimizing production cloud infrastructure on AWS. I work with EKS, ECS, ECR, AWS Batch, and CloudMap, with a focus on reliability, scalability, cost optimization, and operational excellence.
 
@@ -20,7 +20,7 @@ Outside of work, I run **TechRAIJIN**, a technical platform where I share practi
 ## What I do in AWS Managed Services
 
 - Monitor dashboards and incident queues, and handle alerts and incidents that need human intervention in customer environments
-- Fulfil change requests and service requests, including creating and modifying AWS resources
+- Implement customer requests for change (RFCs) and service requests, including creating and modifying AWS resources in customer accounts on their behalf
 - Troubleshoot complex issues across compute, networking, IAM, and containers, and support security events
 - Run routine operations: patch management, backup and continuity, monitoring, remediation, security and compliance
 - Follow ITIL-based incident, problem, change, and request processes to meet SLAs
