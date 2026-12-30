@@ -15,7 +15,7 @@ I have 3+ years of experience designing, operating, and optimizing production cl
 
 On the DevOps side, I write Infrastructure as Code with Terraform, build CI/CD pipelines, and run containerized workloads on Docker and Kubernetes.
 
-I am deepening my cloud native skills through hands-on Kubernetes projects built on CNCF tools (Argo CD, Kyverno, Falco, Prometheus), and I hold the CNCF KCNA and KCSA certifications. I want to learn from and contribute to the CNCF community.
+I am deepening my cloud native skills through hands-on Kubernetes projects built on CNCF tools (Argo CD, Argo Rollouts, KEDA, Kyverno, Falco, Prometheus), and I hold the CNCF KCNA and KCSA certifications. I want to learn from and contribute to the CNCF community.
 
 Outside of work, I run **TechRAIJIN**, a technical platform where I share practical insights on Cloud, DevOps, and AWS.
 
@@ -32,6 +32,7 @@ Outside of work, I run **TechRAIJIN**, a technical platform where I share practi
 
 | Project | What it shows | CNCF tools |
 |---------|---------------|------------|
+| [eks-event-driven-autoscaling](https://github.com/Sshakshi16/eks-event-driven-autoscaling) | EKS workers that scale from 0 to 15 pods based on SQS queue depth, canary releases for a web app, Pod Identity with least-privilege roles, and Pod Security `restricted` namespaces | KEDA, Argo CD, Argo Rollouts, Kubernetes |
 | [eks-secure-platform](https://github.com/Sshakshi16/eks-secure-platform) | Security-focused EKS platform: admission policies, runtime threat detection, vulnerability scanning, network policies, and Pod Identity | Argo CD, Kyverno, Falco, Kubernetes NetworkPolicy |
 | [eks-gitops-platform](https://github.com/Sshakshi16/eks-gitops-platform) | EKS cluster on Terraform, operated through GitOps with an app-of-apps pattern, Prometheus and Grafana monitoring, and a hardened demo app with HPA and PodDisruptionBudget | Kubernetes, Argo CD, Prometheus |
 | [AWS-EKS-Application-Deployment](https://github.com/Sshakshi16/AWS-EKS-Application-Deployment) | Containerized app deployed to EKS with Terraform, Kubernetes manifests, Argo CD, and a GitHub Actions pipeline | Kubernetes, Argo CD |
@@ -48,7 +49,7 @@ Outside of work, I run **TechRAIJIN**, a technical platform where I share practi
 ## CNCF and cloud native
 
 - CNCF certified: **KCNA** and **KCSA** (The Linux Foundation)
-- Hands-on with Kubernetes, GitOps (Argo CD), policy as code (Kyverno), runtime security (Falco), and observability (Prometheus, Grafana)
+- Hands-on with Kubernetes, GitOps (Argo CD), progressive delivery (Argo Rollouts), event-driven autoscaling (KEDA), policy as code (Kyverno), runtime security (Falco), and observability (Prometheus, Grafana)
 - Running Kubernetes workloads on EKS day to day in a production operations role
 - Sharing what I learn through TechRAIJIN
 - Interested in attending CNCF events to learn from maintainers and bring ideas back to the community
