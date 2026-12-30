@@ -32,8 +32,18 @@ Outside of work, I run **TechRAIJIN**, a technical platform where I share practi
 
 | Project | What it shows | CNCF tools |
 |---------|---------------|------------|
-| [eks-gitops-platform](https://github.com/Sshakshi16/eks-gitops-platform) | EKS cluster on Terraform, operated through GitOps with an app-of-apps pattern, Prometheus and Grafana monitoring, and a hardened demo app with HPA and PodDisruptionBudget | Kubernetes, Argo CD, Prometheus |
 | [eks-secure-platform](https://github.com/Sshakshi16/eks-secure-platform) | Security-focused EKS platform: admission policies, runtime threat detection, vulnerability scanning, network policies, and Pod Identity | Argo CD, Kyverno, Falco, Kubernetes NetworkPolicy |
+| [eks-gitops-platform](https://github.com/Sshakshi16/eks-gitops-platform) | EKS cluster on Terraform, operated through GitOps with an app-of-apps pattern, Prometheus and Grafana monitoring, and a hardened demo app with HPA and PodDisruptionBudget | Kubernetes, Argo CD, Prometheus |
+| [AWS-EKS-Application-Deployment](https://github.com/Sshakshi16/AWS-EKS-Application-Deployment) | Containerized app deployed to EKS with Terraform, Kubernetes manifests, Argo CD, and a GitHub Actions pipeline | Kubernetes, Argo CD |
+| [MongoDB-Application-Deployment](https://github.com/Sshakshi16/MongoDB-Application-Deployment) | MongoDB and Mongo Express on Kubernetes using Deployments, Services, ConfigMaps, and Secrets | Kubernetes |
+
+## More projects
+
+- [Jenkins-DockerCICD](https://github.com/Sshakshi16/Jenkins-DockerCICD) and [Jenkins---GitHub---Docker---Pipeline](https://github.com/Sshakshi16/Jenkins---GitHub---Docker---Pipeline): Jenkins CI/CD that builds a Docker image and pushes it to Docker Hub
+- [AWS-CICD-Pipeline](https://github.com/Sshakshi16/AWS-CICD-Pipeline): CodeCommit, CodeBuild, CodeDeploy, and CodePipeline
+- [Azure-terraform-Pipeline](https://github.com/Sshakshi16/Azure-terraform-Pipeline): Azure DevOps pipeline that provisions Azure resources with Terraform
+- [AWS-VPC-Creation](https://github.com/Sshakshi16/AWS-VPC-Creation) and [AWS-Peering-Connection](https://github.com/Sshakshi16/AWS-Peering-Connection): AWS networking
+- [AWS-Lambda---AWS-API-Gateway-Integration-Project](https://github.com/Sshakshi16/AWS-Lambda---AWS-API-Gateway-Integration-Project): serverless API with Lambda and API Gateway
 
 ## CNCF and cloud native
 
