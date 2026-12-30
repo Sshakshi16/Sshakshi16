@@ -1,6 +1,6 @@
 # Hi, I'm Sakshi Sawalikar 👋
 
-**Cloud Operations Engineer @ AWS Managed Services (AMS)** | Kubernetes | EKS | ECS | Terraform | Docker | CI/CD
+**Cloud Operations Engineer @ AWS Managed Services (AMS)** | CNCF-certified (KCNA, KCSA) | Kubernetes | EKS | GitOps | Cloud Native Security
 
 📍 Pune, Maharashtra, India
 🔗 [LinkedIn](https://www.linkedin.com/in/sakshi-radhakrushna/)
@@ -15,6 +15,8 @@ I have 3+ years of experience designing, operating, and optimizing production cl
 
 On the DevOps side, I write Infrastructure as Code with Terraform, build CI/CD pipelines, and run containerized workloads on Docker and Kubernetes.
 
+I am deepening my cloud native skills through hands-on Kubernetes projects built on CNCF tools (Argo CD, Kyverno, Falco, Prometheus), and I hold the CNCF KCNA and KCSA certifications. I want to learn from and contribute to the CNCF community.
+
 Outside of work, I run **TechRAIJIN**, a technical platform where I share practical insights on Cloud, DevOps, and AWS.
 
 ## What I do in AWS Managed Services
@@ -25,6 +27,21 @@ Outside of work, I run **TechRAIJIN**, a technical platform where I share practi
 - Run routine operations: patch management, backup and continuity, monitoring, remediation, security and compliance
 - Follow ITIL-based incident, problem, change, and request processes to meet SLAs
 - Reduce operational overhead by automating common activities while keeping security and compliance controls in place
+
+## Cloud native projects
+
+| Project | What it shows | CNCF tools |
+|---------|---------------|------------|
+| [eks-gitops-platform](https://github.com/Sshakshi16/eks-gitops-platform) | EKS cluster on Terraform, operated through GitOps with an app-of-apps pattern, Prometheus and Grafana monitoring, and a hardened demo app with HPA and PodDisruptionBudget | Kubernetes, Argo CD, Prometheus |
+| [eks-secure-platform](https://github.com/Sshakshi16/eks-secure-platform) | Security-focused EKS platform: admission policies, runtime threat detection, vulnerability scanning, network policies, and Pod Identity | Argo CD, Kyverno, Falco, Kubernetes NetworkPolicy |
+
+## CNCF and cloud native
+
+- CNCF certified: **KCNA** and **KCSA** (The Linux Foundation)
+- Hands-on with Kubernetes, GitOps (Argo CD), policy as code (Kyverno), runtime security (Falco), and observability (Prometheus, Grafana)
+- Running Kubernetes workloads on EKS day to day in a production operations role
+- Sharing what I learn through TechRAIJIN
+- Interested in attending CNCF events to learn from maintainers and bring ideas back to the community
 
 ## Core skills
 
@@ -42,6 +59,8 @@ Outside of work, I run **TechRAIJIN**, a technical platform where I share practi
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -65,6 +84,7 @@ Outside of work, I run **TechRAIJIN**, a technical platform where I share practi
 - AWS Certified Machine Learning Engineer – Associate
 - AWS Certified AI Practitioner
 - AWS Certified Cloud Practitioner
+- AWS Cloud Operations Certificate
 
 ## Education
 
@@ -72,7 +92,8 @@ B.Tech in Computer Programming, M.G.M's Jawaharlal Nehru College of Engineering 
 
 ## Currently working on
 
-- Kubernetes and EKS portfolio projects (Terraform, CI/CD, observability)
+- More Kubernetes and EKS projects: service mesh, observability with OpenTelemetry, and supply chain security
+- Preparing for CKA and CKS
 - Content for TechRAIJIN
 
 ## Connect
