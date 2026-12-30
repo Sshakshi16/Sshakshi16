@@ -1,6 +1,6 @@
 # Hi, I'm Sakshi Sawalikar 👋
 
-**Cloud & DevOps Engineer @ Amazon Web Services (AWS)** | Kubernetes | EKS | ECS | Terraform | Docker | CI/CD
+**Cloud Operations Engineer @ AWS Managed Services (AMS)** | Kubernetes | EKS | ECS | Terraform | Docker | CI/CD
 
 📍 Pune, Maharashtra, India
 🔗 [LinkedIn](https://www.linkedin.com/in/sakshi-radhakrushna/)
@@ -9,11 +9,22 @@
 
 ## About me
 
+I am a Cloud Operations Engineer in **AWS Managed Services (AMS)**. I help operate customer AWS environments as part of a 24/7 follow-the-sun operations team, working with a secure, read-only-by-default access model where every access is justified and logged in AWS CloudTrail.
+
 I have 3+ years of experience designing, operating, and optimizing production cloud infrastructure on AWS. I work with EKS, ECS, ECR, AWS Batch, and CloudMap, with a focus on reliability, scalability, cost optimization, and operational excellence.
 
 On the DevOps side, I write Infrastructure as Code with Terraform, build CI/CD pipelines, and run containerized workloads on Docker and Kubernetes.
 
 Outside of work, I run **TechRAIJIN**, a technical platform where I share practical insights on Cloud, DevOps, and AWS.
+
+## What I do in AWS Managed Services
+
+- Monitor dashboards and incident queues, and handle alerts and incidents that need human intervention in customer environments
+- Fulfil change requests and service requests, including creating and modifying AWS resources
+- Troubleshoot complex issues across compute, networking, IAM, and containers, and support security events
+- Run routine operations: patch management, backup and continuity, monitoring, remediation, security and compliance
+- Follow ITIL-based incident, problem, change, and request processes to meet SLAs
+- Reduce operational overhead by automating common activities while keeping security and compliance controls in place
 
 ## Core skills
 
@@ -39,7 +50,7 @@ Outside of work, I run **TechRAIJIN**, a technical platform where I share practi
 
 | Role | Company | Period |
 |------|---------|--------|
-| Cloud Operations Engineer I | Amazon Web Services | Present |
+| Cloud Operations Engineer I (AWS Managed Services) | Amazon Web Services | Present |
 | AWS Cloud Engineer | Amazon Web Services | Sep 2025 – Jul 2026 |
 | AWS Cloud Associate | Amazon Web Services | Apr 2024 – Aug 2025 |
 | DevOps Engineer | AFour Technologies | Mar 2023 – Mar 2024 |
@@ -71,4 +82,3 @@ B.Tech in Computer Programming, M.G.M's Jawaharlal Nehru College of Engineering 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Sshakshi16&show_icons=true&hide_border=true" alt="GitHub stats" />
 </p>
-
